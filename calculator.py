@@ -1,5 +1,9 @@
 def add(a:float, b:float) -> float:
+<<<<<<< HEAD
     """Sum two numeric values."""
+=======
+    """add two numbers and return the results"""
+>>>>>>> branch-a
     return a + b
 
 def subtract(a:float, b:float) -> float:
