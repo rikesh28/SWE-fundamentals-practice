@@ -1,5 +1,5 @@
 def add(a:float, b:float) -> float:
-    """add two numbers"""
+    """add two numbers and return the results"""
     return a + b
 
 def subtract(a:float, b:float) -> float:
